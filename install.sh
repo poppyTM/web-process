@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # PortoCraft — instalador Linux (one-liner):
-#   curl -fsSL https://raw.githubusercontent.com/raillen/web-process/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/poppyTM/web-process/main/install.sh | bash
 # Uso: install.sh [versao]   (ex.: v0.01; sem argumento pega a ultima release)
 set -euo pipefail
 
-REPO="raillen/web-process"
+REPO="poppyTM/web-process"
 VERSION="${1:-latest}"
 
 case "$(uname -m)" in

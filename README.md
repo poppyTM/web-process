@@ -15,22 +15,22 @@ CPU/RAM/threads/conexões, filtros, colunas configuráveis e controle total do p
 ## Instalação (one-liner)
 
 Baixa a última release do
-[GitHub](https://github.com/raillen/web-process/releases/latest), confere o
+[GitHub](https://github.com/poppyTM/web-process/releases/latest), confere o
 `SHA256SUMS`, instala o binário e cria o atalho (menu de aplicativos no Linux,
 área de trabalho + menu iniciar no Windows):
 
 ```bash
 # Linux (binário em ~/.local/bin/portocraft)
-curl -fsSL https://raw.githubusercontent.com/raillen/web-process/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/poppyTM/web-process/main/install.sh | bash
 ```
 
 ```powershell
 # Windows (PowerShell — binário em %LOCALAPPDATA%\Programs\PortoCraft)
-irm https://raw.githubusercontent.com/raillen/web-process/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/poppyTM/web-process/main/install.ps1 | iex
 ```
 
 Para uma versão específica: `bash install.sh v0.01` (ou baixe o pacote em
-[Releases](https://github.com/raillen/web-process/releases) e extraia na mão).
+[Releases](https://github.com/poppyTM/web-process/releases) e extraia na mão).
 
 ## Como rodar (do código)
 

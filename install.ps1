@@ -1,10 +1,10 @@
 # PortoCraft — instalador Windows (one-liner, no PowerShell):
-#   irm https://raw.githubusercontent.com/raillen/web-process/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/poppyTM/web-process/main/install.ps1 | iex
 # Uso: install.ps1 [versao]   (ex.: v0.01; sem argumento pega a ultima release)
 param([string]$Version = "latest")
 
 $ErrorActionPreference = "Stop"
-$Repo = "raillen/web-process"
+$Repo = "poppyTM/web-process"
 
 if ($env:PROCESSOR_ARCHITECTURE -notin @("AMD64", "x86")) {
     throw "PortoCraft: arquitetura nao suportada ($env:PROCESSOR_ARCHITECTURE). So ha binario Windows x86_64."
