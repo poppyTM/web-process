@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 256">
+  <defs>
+    <linearGradient id="tile-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a3d62"/>
+      <stop offset="0.55" stop-color="#0e7c86"/>
+      <stop offset="1" stop-color="#12b5a5"/>
+    </linearGradient>
+    <linearGradient id="wordmark-gradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2bc4b2"/>
+      <stop offset="1" stop-color="#3fe0c5"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="url(#tile-gradient)"/>
+  <path d="M64 208 L64 116 A64 64 0 0 1 192 116 L192 208" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
+  <rect x="93" y="166" width="18" height="42" rx="9" fill="#ffffff"/>
+  <rect x="119" y="126" width="18" height="82" rx="9" fill="#ffffff"/>
+  <rect x="145" y="148" width="18" height="60" rx="9" fill="#ffffff"/>
+  <circle cx="102" cy="150" r="7.5" fill="#8cf5da"/>
+  <circle cx="128" cy="110" r="7.5" fill="#8cf5da"/>
+  <circle cx="154" cy="132" r="7.5" fill="#8cf5da"/>
+  <rect x="48" y="206" width="160" height="16" rx="8" fill="#ffffff" opacity="0.92"/>
+  <text x="290" y="120" font-family="Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-1"><tspan fill="#ffffff">Porto</tspan><tspan fill="url(#wordmark-gradient)">Craft</tspan></text>
+  <text x="294" y="172" font-family="Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="7" fill="#9fb3c8">PROCESSOS WEB E PORTAS</text>
+</svg>

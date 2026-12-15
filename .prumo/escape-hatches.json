@@ -1,0 +1,17 @@
+{
+  "waivers": [
+    {
+      "crate": "web-process",
+      "file": "src/infrastructure/process_control.rs",
+      "reason": "libc::kill (SIGTERM/SIGKILL/SIGSTOP/SIGCONT and existence probes) and libc::geteuid have no safe std equivalent for arbitrary PIDs; external kill binaries are not guaranteed on unix.",
+      "safety": "Each call passes only a pid_t derived from a u32 PID and fixed signal constants; no pointers from untrusted input reach unsafe code. Every block carries a SAFETY comment.",
+      "removal_condition": "Replace when std exposes process signaling, or switch to per-platform external commands if the supported platform set becomes Linux-only with coreutils guaranteed."
+    },
+    {
+      "file": "src/features/process_manager/formatting.rs",
+      "reason": "libc::localtime_r is the only dependency-free way to obtain the local UTC offset for clock formatting on unix.",
+      "safety": "The time_t value is the current system time and the tm output struct is fully initialized via zeroed() before the call; null result falls back to UTC offset 0.",
+      "removal_condition": "Replace if the chrono/time crate becomes a dependency for other reasons."
+    }
+  ]
+}
